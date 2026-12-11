@@ -22,3 +22,7 @@ Thumbs.db
 # AI Governance & Workspace Memory
 .ai/
 
+# Sensitive institutional documents (contains personal data)
+projeto/RelExtensao.pdf
+
+
