@@ -19,6 +19,7 @@
 | **Público-Alvo** | Discentes da Unidade Carangola, comunidade acadêmica da UEMG e visitantes da Mostra de Cursos |
 | **Financiamento / Custo de Infraestrutura** | Sem financiamento institucional (custo operacional zero) |
 | **Plataforma em Produção** | https://infohub-uemgcarangola.vercel.app/ |
+| **Repositório Público (Código Aberto)** | [CursoSistemasUEMGCarangola/InfoHub-UEMG-Carangola: Hub de informações dos setores da Unidade Acadêmica de Carangola](https://github.com/CursoSistemasUEMGCarangola/InfoHub-UEMG-Carangola) |
 
 ---
 
@@ -119,12 +120,22 @@ Os 10 temas setoriais mapeados e organizados em ordem alfabética na grade 5x2 d
 
 ## 7. Resultados Obtidos e Impacto Extensionista
 
-* **Entrega Tecnológica em Produção:** Plataforma web responsiva, instalável (PWA), validada por testes automatizados e disponível publicamente em https://infohub-uemgcarangola.vercel.app/.
+* **Entrega Tecnológica em Produção e Código Aberto:** Plataforma web responsiva, instalável (PWA), validada por testes automatizados e disponível publicamente em https://infohub-uemgcarangola.vercel.app/. Todo o código-fonte do projeto encontra-se disponível de forma pública no repositório institucional [CursoSistemasUEMGCarangola/InfoHub-UEMG-Carangola: Hub de informações dos setores da Unidade Acadêmica de Carangola](https://github.com/CursoSistemasUEMGCarangola/InfoHub-UEMG-Carangola), possibilitando auditoria, transparência e evolução contínua por futuras turmas do curso.
 * **Impacto para a Comunidade Acadêmica:** Redução da barreira de acesso às informações institucionais da UEMG Carangola para calouros, veteranos, docentes, técnicos e visitantes da Mostra de Cursos, por meio de navegação direta em smartphones e desktops.
 * **Impacto Pedagógico e Formativo:** Os estudantes do 2º período de Sistemas de Informação aplicaram na prática conceitos de Programação 2, HTML5, CSS3, JavaScript, versionamento com Git/GitHub, Engenharia de Requisitos, acessibilidade, LGPD e ética profissional em campo, consolidando a indissociabilidade entre ensino e extensão.
 
 ---
 
-## 8. Conclusão
+## 8. Nota de Transparência sobre o Uso de Inteligência Artificial
+
+Em consonância com as diretrizes contemporâneas de ética, transparência acadêmica e inovação pedagógica no ensino superior de computação, registra-se que este projeto utilizou ferramentas de **Inteligência Artificial Generativa (LLMs)** como apoio durante as etapas de concepção arquitetural, engenharia de software e refinamento de código:
+
+* **Pair Programming e Aceleração Técnica:** A IA atuou como assistente técnico sob supervisão direta do professor orientador e dos estudantes, auxiliando na geração de *scaffolding* semântico, refatoração cirúrgica e elaboração de testes automatizados.
+* **Engenharia de Sustentação Baseada em Contexto (RAG):** Todas as intervenções técnicas no código do Hub seguiram protocolos estritos de governança, respeitando restrições invioláveis de segurança, ausência de custos e fidelidade à identidade visual da UEMG.
+* **Responsabilidade Humana Integral:** Todo o código gerado, decisões arquiteturais, validação de informações junto aos setores, critérios de acessibilidade e verificações de segurança foram criticamente revisados, testados e homologados pelos docentes e discentes responsáveis pela disciplina. A utilização de IA não substitui o rigor conceitual nem a autoria intelectual pedagógica da extensão curricularizada.
+
+---
+
+## 9. Conclusão
 
 O projeto **InfoHub UEMG Carangola** cumpriu integralmente sua proposta de curricularização da extensão universitária na disciplina de Programação 2. Ao unir rigor técnico, arquitetura sustentável de custo zero, conformidade legal e colaboração direta com os setores administrativos e acadêmicos da Unidade Carangola, o projeto entregou uma solução digital funcional, acessível e perene, consolidando-se como instrumento concreto de orientação à comunidade acadêmica e de formação cidadã e profissional dos futuros bacharéis em Sistemas de Informação.
